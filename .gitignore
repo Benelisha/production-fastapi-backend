@@ -233,3 +233,11 @@ credentials.json
 secrets/
 private_data/
 .DS_Store
+
+# Local course material, IDE settings and SQLite state
+/Resources/
+/PyCharmHome/
+.idea/
+/fastapi/fastapienv/
+*.db
+*.db-*
